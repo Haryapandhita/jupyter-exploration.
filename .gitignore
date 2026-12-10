@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+# downloaded workshop data (cloned by the notebooks)
+workshop-chihuahua-vs-muffin/
+data/
