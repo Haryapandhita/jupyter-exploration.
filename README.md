@@ -29,6 +29,21 @@ Chihuahua faces and blueberry muffins share colors, round shapes and dark "dots"
 - The CNN reached **90 %** validation accuracy while also using augmentation, so it is less likely to just memorize the 120 training images.
 - With only 30 validation images, one image equals 3.3 percentage points, so these scores move a lot between runs.
 
+**CNN predictions on the validation set** (red = wrong):
+
+![CNN validation predictions](results/Lab05_cnn_validation_predictions.jpg)
+
+More images in [`results/`](results/): sample training images and the neural network's validation predictions.
+
+## Key Findings
+- All 3 CNN mistakes were **muffins predicted as chihuahuas**; every chihuahua was classified correctly.
+- Moving from a flat network to a CNN with augmentation kept validation accuracy at 90 % while making the model less dependent on memorizing the tiny training set.
+
+## Technologies Used
+- **Python 3**, Jupyter / Google Colab
+- **PyTorch** and **torchvision** (datasets, transforms, CNN, training loop)
+- **NumPy, matplotlib, PIL** (data handling and visualization)
+
 ## How to run
 **Google Colab (recommended):** open a notebook in Colab and choose `Runtime → Run all`. The first cell downloads the data automatically.
 
